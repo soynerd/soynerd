@@ -1,31 +1,72 @@
-<h1 align="center">Hi 👋, I'm Naveen</h1>
-<h3 align="center">A Nerd By Birth</h3>
-<img align = "right" width ="400" src="https://media.licdn.com/dms/image/D5612AQGOmwfIE5mlWA/article-cover_image-shrink_720_1280/0/1674617947228?e=2147483647&v=beta&t=FTU_isQ6VYfV5D_ueFHPWvT8ZqgDeJG3yr8Mi8lpfk0">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=soynerd&label=Profile%20views&color=0e75b6&style=flat" alt="soynerd" /> </p>
-
-- 🔭 I’m currently working on [Portfolio Site](https://soyenrd.co.in/)
-
-- 🌱 I’m currently learning **Next JS**
-
-- 👯 I’m looking to collaborate on **Any idea**
-
-- 👨‍💻 All of my projects are available at [https://soynerd.github.io/Me/](https://soynerd.github.io/Me/)
-
-- 💬 Ask me about **Express**
-
-- 📫 How to reach me **canyouguss@gmail.com**
-
-- ⚡ Fun fact **Anime Fanboy**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/soynerd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="soynerd" height="30" width="40" /></a>
-<a href="https://discord.gg/soynerd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="soynerd" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coast.svg">
+    <img src="./assets/coast.gif" alt="Hey, I'm Naveen. Full-stack engineer based in India.">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://soynerd.co.in/"><img src="./assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/soynerd/"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:canyouguss@gmail.com"><img src="./assets/email.svg" alt="Email Naveen"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=soynerd&show_icons=true&locale=en&layout=compact" alt="soynerd" /></p>
+I build full-stack web apps with **TypeScript** and **React**. Sometimes I start with a question like “How does Prisma turn this object into SQL?” and end up [writing my own ORM](https://github.com/soynerd/light-orm).
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=soynerd&" alt="soynerd" /></p>
+<p align="center">
+  <img src="./assets/frontend.svg" alt="Front end — TypeScript, React, Next.js and Tailwind CSS">
+  <img src="./assets/backend.svg" alt="Back end and data — Node.js, PostgreSQL, Prisma and Redis">
+</p>
+
+<h2 align="center">Featured projects</h2>
+
+<p align="center">
+  <a href="https://github.com/soynerd/airstream"><img src="./assets/airstream.svg" alt="AirStream · Peer-to-peer file sharing"></a>
+</p>
+
+Scan a QR code to send a file from your laptop to your phone. **WebSockets** pair the browsers, and **WebRTC** transfers the file directly.
+
+<p align="center">
+  <strong><a href="https://airstream-beta.vercel.app/">Try AirStream ↗</a></strong>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/airstream">Source</a>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/airstream/blob/main/hooks/useFileTransfer.ts">Transfer logic</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/soynerd/trip-matcher"><img src="./assets/tripmatch.svg" alt="Tripmatch · Group trip planner"></a>
+</p>
+
+Friends share their travel preferences through personal WhatsApp links. My **Next.js** backend uses the **OpenAI API** to suggest destinations, itineraries and costs per person.
+
+<p align="center">
+  <strong><a href="https://trip-matcher.vercel.app/">Plan a trip ↗</a></strong>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/trip-matcher">Source</a>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/trip-matcher/blob/main/src/lib/trips.ts">Trip matching</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/soynerd/light-orm"><img src="./assets/light-orm.svg" alt="Light ORM · A TypeScript ORM for PostgreSQL"></a>
+</p>
+
+Define a model once and **TypeScript** checks your filters, inserts and updates. My query builder turns them into parameterized **PostgreSQL** queries.
+
+<p align="center">
+  <strong><a href="https://todo.soynerd.co.in/">Example app ↗</a></strong>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/light-orm">Source</a>
+  &nbsp;·&nbsp; <a href="https://github.com/soynerd/light-orm/blob/main/packages/orm/src/query-builder.ts">Query builder</a>
+</p>
+
+<details>
+<summary><strong>More projects · APIs and campus tools</strong></summary>
+
+- [Diagnostic booking API](https://github.com/soynerd/eve_backend) — A Node.js API that caches test listings in Redis and uses PostgreSQL to prevent duplicate payment processing.
+- [Fuel route planner](https://github.com/soynerd/spotter-backend) — A Django API that recommends affordable fuel stops along a route, taking the vehicle's range into account.
+- [IIITB Campus Hub](https://github.com/soynerd/college-site) — A mobile-friendly campus map, faculty reviews and a shared library of course materials.
+
+</details>
+
+---
+
+One of my first HTML projects was [a résumé for Monkey D. Luffy](https://soynerd.github.io/luffy-Resume/). Still a _One Piece_ fan.
+
+**Get in touch** &nbsp; [canyouguss@gmail.com](mailto:canyouguss@gmail.com)

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="310" viewBox="0 0 1100 310">
+  <title>Hey, I'm Naveen. Full-stack engineer based in India.</title>
+  <desc>A commuter train passes a cat watching the sunset on the coast.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .train { animation: pass 24s linear -7s infinite }
+      .star { animation: twinkle 4s ease-in-out infinite alternate }
+      .comet { animation: shoot 14s ease-out -1s infinite }
+      .glint { animation: twinkle 3s ease-in-out -1s infinite alternate }
+    }
+    @keyframes pass { from { transform: translateX(410px) } to { transform: translateX(-930px) } }
+    @keyframes twinkle { from { opacity:.4 } to { opacity:1 } }
+    @keyframes shoot {
+      0% { opacity:0; transform:translate(70px,-35px) }
+      5% { opacity:1 }
+      18%,100% { opacity:0; transform:translate(-230px,115px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1100" height="310" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#161539"/><stop offset=".31" stop-color="#534287"/>
+      <stop offset=".62" stop-color="#bf6699"/><stop offset=".84" stop-color="#fc9184"/>
+      <stop offset="1" stop-color="#ffd69b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff798"/><stop offset=".34" stop-color="#ffb467" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff816a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#101025"/><stop offset=".38" stop-color="#14102d"/>
+      <stop offset=".46" stop-color="#171234" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#191436" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <path id="spark" d="M0-9Q1-1 7 0 1 1 0 9-1 1-7 0-1-1 0-9" fill="#fff0bd"/>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#f69991"/><stop offset=".5" stop-color="#aa6c9e"/><stop offset="1" stop-color="#524987"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#ff9878"/><stop offset="1" stop-color="#ffe59d"/>
+    </linearGradient>
+    <pattern id="windows" width="15" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#ffb986" d="M1 2h4v3H1zm7 7h3v3H8z"/>
+      <path fill="#ac82bd" d="M8 2h3v3H8z"/>
+    </pattern>
+    <g id="car">
+      <rect width="157" height="35" rx="4" fill="#31294e"/>
+      <path d="M4 0h149M0 24h157" stroke="#fb8a79" stroke-width="2"/>
+      <path fill="#50416a" d="M7 4h15v29H7zm64 0h15v29H71zm64 0h15v29h-15z"/>
+      <path fill="url(#glass)" d="M9 6h5v13H9zm6 0h5v13h-5zm12 0h18v13H27zm21 0h18v13H48zm25 0h5v13h-5zm6 0h5v13h-5zm12 0h18v13H91zm21 0h18v13h-18zm25 0h5v13h-5zm6 0h5v13h-5z"/>
+      <path d="M38 19v-4a3 3 0 1 1 5 0v4zm56 0v-6a3 3 0 1 1 5 0v6z" fill="#734058"/>
+      <path d="M30 0v-4h35v4m26 0v-4h32v4" fill="#302749"/>
+    </g>
+    <g id="pole" fill="#1d1c3d" stroke="#1d1c3d">
+      <path d="M-3 0h6l2 182H-5zM-25 12h50v3h-50zm6 15h38v3h-38z"/>
+      <path d="M-21 15 0 34l21-19M-14 30 0 42l14-12" fill="none" stroke-width="2"/>
+      <path d="M-22 6v6M-10 6v6M10 6v6M22 6v6M-15 22v6M15 22v6" stroke-width="4"/>
+      <rect x="4" y="39" width="12" height="21" rx="2"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <!-- Sky and illuminated water. -->
+    <path fill="url(#sky)" d="M0 0h1100v211H0z"/>
+    <path fill="url(#sea)" d="M0 210h1100v100H0z"/>
+    <ellipse cx="805" cy="182" rx="290" ry="170" fill="url(#glow)"/>
+    <g fill="none" stroke="#ffc0a2" stroke-width="1.2" opacity=".4">
+      <circle cx="805" cy="179" r="88"/><circle cx="805" cy="179" r="116" stroke-dasharray="2 9"/>
+    </g>
+    <circle cx="805" cy="178" r="62" fill="#fff4b5"/>
+    <path fill="#ffd39f" d="m712 150 48-2 56 3-98 2zm141 31 93-3-70 6-55-1z"/>
+    <path fill="#ffb2a0" opacity=".53" d="m521 90 54-7 26 5 41 6-105-2zm20 47 107-9 48 4-110 7zm255-24 65-6 41-10 58-4-9 8-93 11zm134-47 92-17 78-5v8l-74 4z"/>
+    <path stroke="#ffd6b9" stroke-linecap="round" stroke-width="2" opacity=".58" d="m442 157 195-5m-38-37 85 3m-29 21 41-2m183-8 112-12m-53-31 49-4"/>
+    <path fill="#9c5686" d="M280 166 478 125l62 20 47 2 47 23 49 6 90 35H280zm820-49-61 21-38 2-34 17-48 12-31 23-48 19h260z"/>
+    <path fill="#5b447b" d="m310 146 94-11 98 16 92 36 36 7 78 17H310zm790 4-60 3-56 27-27 3-60 28h203z"/>
+    <g class="glint" fill="#ffe69f">
+      <path d="M721 210h162l-73 4zm33 6h89l-18 2h-84zm-12 5h72l38 2-98 1zm29 6h61l-51 2zm-40 7 122-2-51 4zm53 6h51l-70 3zm-24 4h39l-24 2z"/>
+    </g>
+    <path fill="none" stroke="#f7a1a4" stroke-width="2" d="M576 219h113m-39 8h67m115 4h85m-20-12h91M702 240h31m119 1h81"/>
+    <g fill="none" stroke="#4d3767" stroke-width="2.6" stroke-linecap="round">
+      <path d="M680 104q10-3 14 6 4-9 13-9m9-16q6-1 9 5 3-6 9-6m119 69q6 0 9 5 3-7 10-7"/>
+    </g>
+
+    <!-- Across the bay. -->
+    <g transform="translate(938 110) scale(.88)">
+      <g fill="#43335f"><path id="town" d="M0 115V97h18V78h22V65h24v22h12V50h13v-9h18v9h7v22h16V47h20v18h14V9h30v106z"/></g>
+      <use xlink:href="#town" fill="url(#windows)" opacity=".72"/>
+    </g>
+    <path fill="#281e48" d="M1100 132h-21v36l-9-5-24 11v10h-18v-28h-16v15h-10v19l-22-8-21 10v10l-49 6v6h190z"/>
+    <path fill="#ffbd88" d="M1014 164h5v5h-5zm7 0h5v5h-5zm32 15h11v5h-11zm15 0h11v5h-11zm-101 14h6v4h-6zm13 0h6v4h-6z"/>
+    <path d="M480 249h620v12H480zM654 261h14v30h-14zm137 0h13v43h-13zm142 0h14v33h-14z" fill="#251e43"/>
+    <path d="M502 252h598" stroke="#9b5671" stroke-width="2"/>
+    <g class="train">
+      <g transform="translate(1090 219) scale(-.83 .85)">
+        <use xlink:href="#car" x="-161"/><use xlink:href="#car"/><use xlink:href="#car" x="161"/><use xlink:href="#car" x="322"/>
+        <path d="M478 0q8 0 16 24v11h-18z" fill="#33264a"/>
+        <path d="M478 5h4l6 13h-10z" fill="#ffbe87"/>
+        <path d="M491 25h3" stroke="#fff8b8" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+    <use xlink:href="#pole" transform="translate(1020 39) scale(1.2)"/>
+    <g stroke="#201b43" stroke-width="2" fill="none">
+      <path d="M799-9Q912 75 994 46l113-45M869-8q99 73 177 54l76-31M871-17q98 104 131 83l126-26M903-8q80 84 135 74l82-14"/>
+    </g>
+    <path fill="#19172f" d="m0 266 491-7 112 9 88 7 143 36H0zm1100-38-248 82h248z"/>
+    <path d="M460 253q122 0 239 19l6 9-238-20z" fill="#18162f"/>
+    <g fill="#18162f" transform="translate(1554 100) scale(-1.02 1.12)">
+      <path d="M886 152q-2-14 7-27l-3-8 1-14 7 7 10-1 7-7-1 16-4 7q11 11 10 24z"/>
+      <path d="M913 145q10 6 18-4t17-6" fill="none" stroke="#18162f" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <path fill="url(#shade)" d="M0 0h1100v310H0z"/>
+    <g stroke="#fff0d2" stroke-linecap="round" stroke-width="2.5">
+      <path opacity=".75" d="M35 105h.1M248 36h.1M316 83h.1M466 53h.1M532 99h.1M581 33h.1M600 67h.1M644 45h.1M678 81h.1M741 23h.1M806 48h.1M895 76h.1M969 25h.1M535 204h.1M581 158h.1M435 273h.1M326 283h.1M85 266h.1"/>
+    </g>
+    <g class="star">
+      <use xlink:href="#spark" transform="translate(538 47)"/><use xlink:href="#spark" transform="translate(754 66) scale(.68)"/>
+      <use xlink:href="#spark" transform="translate(486 201) scale(.8)"/><use xlink:href="#spark" transform="translate(369 43) scale(.55)"/>
+    </g>
+    <path class="comet" d="M623 83l134-70-132 73z" fill="url(#trail)"/>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="m60 51 11 10-11 10m18-1h14" stroke="#ffac8a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none"/>
+      <text x="109" y="70" fill="#ffd2b3" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="bold">Hey, I'm</text>
+      <text x="51" y="182" font-size="124" letter-spacing="-7" font-weight="bold" fill="#fff9ef">Naveen<tspan fill="#ff967c">.</tspan></text>
+      <text x="59" y="240" font-size="29" font-weight="bold" fill="#f1eaff">Full-stack engineer</text>
+      <path stroke="#71678b" stroke-width="2" d="M347 218v27"/>
+      <g transform="translate(367 219)" stroke="#ffb397" stroke-width="2.2" fill="none">
+        <path d="M10 24S1 15 1 10a9 9 0 1 1 18 0q0 5-9 14Z"/><circle cx="10" cy="10" r="3"/>
+      </g>
+      <text x="396" y="240" fill="#ede5fe" font-size="28">India</text>
+    </g>
+  </g>
+</svg>
